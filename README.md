@@ -51,7 +51,7 @@ The `--save=dotenv:.env.local` flag saves these settings to `.env.local`, which 
 Run tests and automatically log results to Confident AI dashboard:
 
 ```bash
-deepeval test run test/test_evaluator.py -v
+deepeval test run test/ -v
 ```
 
 This command:

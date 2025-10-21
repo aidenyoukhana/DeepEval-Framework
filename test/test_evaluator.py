@@ -29,4 +29,5 @@ def test_evaluate_irrelevant_response():
     )
     
     metric = AnswerRelevancyMetric(threshold=0.7)
-    assert_test(test_case, [metric])
+    with pytest.raises(AssertionError):
+        assert_test(test_case, [metric])
